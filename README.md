@@ -15,7 +15,7 @@ livestream-app 🎥🔴🔊 - A <strong>real-time</strong> video steaming and <s
   
 <h2>Zero Compromise on Privacy</h2>
 
-✅ 100% Free and Open Source\
+✅ 100% Free\
 ✅ 100% Encrypted\
 ✅ 100% Private\
 ✅ 0% Personal Data stored
