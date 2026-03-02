@@ -1,4 +1,4 @@
-<h3>Website is live and hosted at <a href="https://streamly-ytx.onrender.com/">streamly-ytx</a></h3>
+<h3>Website is live and hosted at <a href="https://livevideostreamproj.onrender.com/">streamly-ytx</a></h3>
 <div align="center"><img src="/client/public/streamly-ytx-template.png" /></div>
 
 <div align="center">
@@ -8,9 +8,9 @@ streamly-ytx 🎥🔴🔊 - A <strong>real-time</strong> video steaming and <str
 <br/>
 <br/>
  
-<div align="center">
+<!-- <div align="center">
  <video src="https://github.com/user-attachments/assets/0ad2685e-e997-4567-a92b-7ec3022ddb2a"  autoplay muted loop /> 
-</div>
+</div> -->
 <br/>
   
 <h2>Zero Compromise on Privacy</h2>
@@ -22,7 +22,7 @@ streamly-ytx 🎥🔴🔊 - A <strong>real-time</strong> video steaming and <str
 
 <br>
 
-<h1>Key Features of streamly-ytx:</h1>
+<h1>Key Features of LiveStreamApp:</h1>
 
 <br>
 
@@ -92,7 +92,7 @@ Open <a href='http://localhost:5173'>http://localhost:5173</a> in your browser t
 <br>
 <br>
 Pleasure contributing 🕶️ <br>
-Aryan Kalra
+Sahil Kumar
 
 ## Deploying to Render
 

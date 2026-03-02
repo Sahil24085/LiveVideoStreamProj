@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: streamly-ytx-server
+    name: livestream-app-server
     env: node
     path: server
     branch: main
@@ -9,7 +9,7 @@ services:
     startCommand: npm start
 
 static_sites:
-  - name: streamly-ytx-client
+  - name: livestream-app-client
     path: client
     branch: main
     plan: free

@@ -1,5 +1,5 @@
 {
-  "name": "streamly-ytx-main-root",
+  "name": "livestream-app",
   "private": true,
   "engines": {
     "node": "22.x"
