@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: streamly-ytx-server
+    env: node
+    path: server
+    branch: main
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+
+static_sites:
+  - name: streamly-ytx-client
+    path: client
+    branch: main
+    plan: free
+    buildCommand: npm install && npm run build
+    publishPath: dist
